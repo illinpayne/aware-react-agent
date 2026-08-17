@@ -10,13 +10,6 @@
   "arrowParens": "always",
   "endOfLine": "lf",
   "singleAttributePerLine": true,
-  "plugins": ["@trivago/prettier-plugin-sort-imports"],
-  "importOrder": [
-    "^@nestjs/(.*)$",
-    "<THIRD_PARTY_MODULES>",
-    "^src/(.*)$",
-    "^[./]"
-  ],
   "importOrderSeparation": true,
   "importOrderSortSpecifiers": true
 }
